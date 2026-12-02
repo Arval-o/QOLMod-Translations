@@ -111,7 +111,7 @@
             "chinese-supported": "This font supports the Hanzi writing system (Chinese"
         },
         "create-custom-reward": {
-            "first-use-warning": "<cr>Warning</c>\nUsing this tool will permenently edit your save file, this may result in a leaderboard ban.\n<cl>Use at your own risk</c>",
+            "first-use-warning": "<cr>Warning</c>\nUsing this tool will permanently edit your save file, this may result in a leaderboard ban.\n<cl>Use at your own risk</c>",
             "create-button": "Create"
         },
         "labels": {
