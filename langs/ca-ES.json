@@ -15,7 +15,6 @@
     ],
     "fallback-lang": "",
     "font": "notosans.fnt",
-    "alt-font-usage": "Auto",
     "strings": {
         "categories": {
             "level": "Nivell",
