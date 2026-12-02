@@ -14,7 +14,7 @@
         }
     ],
     "fallback-lang": "",
-    "font": "lexend.fnt",
+    "font": "bigFont.fnt",
     "alt-font-usage": "Forced",
     "strings": {
         "categories": {
