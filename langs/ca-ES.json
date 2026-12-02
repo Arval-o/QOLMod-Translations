@@ -45,7 +45,7 @@
         "ui": {
             "coming-soon": "Ben aviat",
             "themes-edit-button": "Editar colors",
-            "ok-button": "OK",
+            "ok-button": "<bm>OK",
             "default-button": "Predeterminat",
             "undo-button": "Desfer",
             "change-font-button": "Canviar font",
