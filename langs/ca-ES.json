@@ -14,7 +14,8 @@
         }
     ],
     "fallback-lang": "",
-    "font": "chatFont.fnt",
+    "font": "notosans.fnt",
+    "alt-font-usage": "Forced",
     "strings": {
         "categories": {
             "level": "Nivell",
