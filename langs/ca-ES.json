@@ -71,49 +71,49 @@
             "anticheat-api-disabled": "<cc>{mod}</c> ha <cr>desactivat</c> l'ús de trucs"
         },
         "colour-setup": {
-            "title": "Select Colour",
-            "add-step": "Add Step",
-            "remove-step": "Remove Step",
-            "player-primary": "Player\nPrimary",
-            "player-secondary": "Player\nSecondary",
-            "player-glow": "Player\nGlow",
-            "chroma": "Chroma",
-            "pastel": "Pastel",
+            "title": "Seleccionar color",
+            "add-step": "Afegir pas",
+            "remove-step": "Eliminar pas",
+            "player-primary": "Jugador\nPrimari",
+            "player-secondary": "Jugador\nSecundari",
+            "player-glow": "Jugador\nBrillantor",
+            "chroma": "Croma",
+            "pastel": "Pastís",
             "gradient": "Gradient",
-            "colour-hint": "Colour:",
-            "effect-speed": "Effect Speed",
+            "colour-hint": "Color:",
+            "effect-speed": "Velocitat d'efecte",
             "red": "R:",
             "green": "G:",
             "blue": "B:",
             "hex": "HEX:"
         },
         "extra-theme-settings": {
-            "title": "Edit Gradient Colours",
-            "title-image": "Edit Background Image"
+            "title": "Editar colors del gradient",
+            "title-image": "Editar imatge de fons"
         },
         "edit-keybind-ui": {
-            "title": "Edit Keybind",
-            "no-keybind": "No Keybind",
-            "toggle-mode-title": "Toggle",
-            "hold-mode-title": "Hold",
-            "hold-inverted-mode-title": "Hold (Inverted)",
-            "toggle-mode-info": "<cc>Toggles</c> if the mod is enabled when you <cl>press</c> the keybind",
-            "hold-mode-info": "<cg>Enables</c> the mod when you press the keybind.\n<cr>Disables</c> the mod when you release the keybind.",
-            "hold-inverted-mode-info": "<cr>Disables</c> the mod when you press the keybind.\n<cg>Enables</c> the mod when you release the keybind."
+            "title": "Editar drecera de teclat",
+            "no-keybind": "Sense drecera de teclat",
+            "toggle-mode-title": "Commutar",
+            "hold-mode-title": "Mantenir",
+            "hold-inverted-mode-title": "Mantenir (Invertit)",
+            "toggle-mode-info": "<cc>Commuta</c> si el mod està activat quan <cl>prems</c> la drecera de teclat",
+            "hold-mode-info": "<cg>Activa</c> el mod quan prems la drecera de teclat.\n<cr>Desactiva</c> el mod quan deixas anar.",
+            "hold-inverted-mode-info": "<cr>Desactiva</c> el mod quan prems la drecera de teclat.\n<cg>Activa</c> el mod quan deixas anar."
         },
         "language-credits": {
-            "title": "Language Credits",
+            "title": "Crèdits de llengua",
             "warning": {
-                "title": "Note",
-                "text": "Language contributors are <cr>NOT</c> <co>QOLMod</c> developers, they <cr>cannot</c> add features or fix bugs.\nPlease <cr>do not</c> message language contributors for bug fixes"
+                "title": "Nota",
+                "text": "Els col·laboradors de llengua <cr>NO SÓN</c> desenvolupadors de <co>QOLMod</c>, i, per tant, <cr>no poden</c> afegir funcions ni arreglar bugs.\nSi us plau, <cr>no</c> enviïs missatges als col·laboradors per demanar que arreglin els bugs."
             }
         },
         "speedhack": {
-            "speed-label": "Speed:",
-            "delete-hint": "Tap a preset to remove it",
+            "speed-label": "Velocitat:",
+            "delete-hint": "Toca una presellecció per eliminar-la.",
             "add-preset-exist": {
-                "title": "Speedhack Preset",
-                "text": "There's already a preset with the value <cc>%s</c>"
+                "title": "Preselecció de Speedhack",
+                "text": "Ja existeix una preselecció amb el valor <cc>%s</c>"
             }
         },
         "font-select": {
