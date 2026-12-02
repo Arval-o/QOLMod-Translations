@@ -62,7 +62,7 @@
             "notification-entered-range-disable": "{mod} desactivat ({percent}%)",
             "notification-speedhack-set": "Speedhack configurat a %s",
             "notification-test": "Això és una notificació de prova :3",
-            "title-error": "Error",
+            "title-error": "<bm>Error",
             "themes-edit-image-button": "Editar imatge",
             "language-missing-unfinished": "No trobes la teva llengua / veus una llengua inacabada?",
             "language-contribute-button": "Col·laborar!",
@@ -98,13 +98,13 @@
             "hold-mode-title": "Mantenir",
             "hold-inverted-mode-title": "Mantenir (Invertit)",
             "toggle-mode-info": "<cc>Commuta</c> si el mod està activat quan <cl>prems</c> la drecera de teclat",
-            "hold-mode-info": "<cg>Activa</c> el mod quan prems la drecera de teclat.\n<cr>Desactiva</c> el mod quan deixas anar.",
-            "hold-inverted-mode-info": "<cr>Desactiva</c> el mod quan prems la drecera de teclat.\n<cg>Activa</c> el mod quan deixas anar."
+            "hold-mode-info": "<cg>Activa</c> el mod quan prems la drecera de teclat.\n<cr>Desactiva</c> el mod quan deixes anar.",
+            "hold-inverted-mode-info": "<cr>Desactiva</c> el mod quan prems la drecera de teclat.\n<cg>Activa</c> el mod quan deixes anar."
         },
         "language-credits": {
             "title": "Crèdits de llengua",
             "warning": {
-                "title": "Nota",
+                "title": "<bm>Nota",
                 "text": "Els col·laboradors de llengua <cr>NO SÓN</c> desenvolupadors de <co>QOLMod</c>, i, per tant, <cr>no poden</c> afegir funcions ni arreglar bugs.\nSi us plau, <cr>no</c> enviïs missatges als col·laboradors per demanar que arreglin els bugs."
             }
         },
@@ -520,7 +520,7 @@
             "no-editor-zoom-limit": "No Zoom Limit",
             "checkpoint-fix": "Fixed Checkpoints",
             "hitbox-trail/opacity": "Opacity",
-            "shortcut/crash-the-game": "Fer petar el joc",
+            "shortcut/crash-the-game": "<bm>Fer petar el joc",
             "paint/vertical-control": "Vertical Control",
             "show-trajectory": "Show Trajectory",
             "show-trajectory/player1": "Player 1",
