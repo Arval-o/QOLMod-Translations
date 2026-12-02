@@ -17,12 +17,12 @@
     "font": "bigFont.fnt",
     "strings": {
         "categories": {
-            "level": "Level",
+            "level": "Nivell",
             "universal": "Universal",
-            "creator": "Creator",
-            "cosmetic": "Cosmetic",
+            "creator": "Creador",
+            "cosmetic": "Cosmètic",
             "speedhack": "Speedhack",
-            "icon effects": "Icon Effects",
+            "icon effects": "Efectes dels Icones",
             "labels": "Labels",
             "config": "Config",
             "search": "Search",
