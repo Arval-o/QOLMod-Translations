@@ -15,6 +15,7 @@
     ],
     "fallback-lang": "",
     "font": "notosans.fnt",
+    "alt-font-usage": "Forced",
     "strings": {
         "categories": {
             "level": "Nivell",
@@ -44,7 +45,7 @@
         "ui": {
             "coming-soon": "Ben aviat",
             "themes-edit-button": "Editar colors",
-            "ok-button": "OK",
+            "ok-button": "<bmf>OK</bmf>",
             "default-button": "Predeterminat",
             "undo-button": "Desfer",
             "change-font-button": "Canviar font",
@@ -63,9 +64,9 @@
             "notification-test": "Això és una notificació de prova :3",
             "title-error": "Error",
             "themes-edit-image-button": "Editar imatge",
-            "language-missing-unfinished": "Llengua no trobada / sense acabar?",
+            "language-missing-unfinished": "No trobes la teva llengua / veus una llengua inacabada?",
             "language-contribute-button": "Col·laborar!",
-            "language-options-title": "Opcions de llengua",
+            "language-options-title": "<bmf>Opcions de llengua</bmf>",
             "crash-confirmation": "Estàs <cc>segur</c> que vols <cr>FER PETAR</c> el joc?\nAixò <cr>NO GUARDARÀ</c> les teves dades.",
             "anticheat-api-disabled": "<cc>{mod}</c> ha <cr>desactivat</c> l'ús de trucs"
         },
