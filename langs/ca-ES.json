@@ -51,7 +51,7 @@
             "change-font-button": "<bm>Canviar font",
             "safe-mode-view-reason-button": "Per què?",
             "export-to-file-button": "<bm>Exportar a arxiu",
-            "import-from-file-button": "Importar d'un arxiu",
+            "import-from-file-button": "<bm>Importar d'un arxiu",
             "language-contributors-button": "Veure col·laboradors",
             "cancel-button": "<bm>Enrere",
             "confirm-button": "<bm>Confirmar",
