@@ -14,8 +14,7 @@
         }
     ],
     "fallback-lang": "",
-    "font": "bigFont.fnt",
-    "alt-font-usage": "Forced",
+    "font": "chatFont.fnt",
     "strings": {
         "categories": {
             "level": "Nivell",
