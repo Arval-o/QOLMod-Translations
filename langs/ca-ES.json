@@ -1,6 +1,18 @@
 {
     "display_name_english": "Catalan",
     "display_name_native": "Català",
+    "contributors": [
+        {
+            "username": "Aralo",
+            "account-id": 25572859,
+            "icon-id": 124,
+            "primary-col": 12,
+            "secondary-col": 4,
+            "glow-enabled": false,
+            "glow-col": 4,
+            "death-effect-id": 16
+        }
+    ],
     "fallback-lang": "",
     "font": "bigFont.fnt",
     "strings": {
