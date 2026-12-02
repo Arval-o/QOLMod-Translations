@@ -45,7 +45,7 @@
         "ui": {
             "coming-soon": "Ben aviat",
             "themes-edit-button": "Editar colors",
-            "ok-button": "<bmf>OK</bmf>",
+            "ok-button": "<bm>OK",
             "default-button": "Predeterminat",
             "undo-button": "Desfer",
             "change-font-button": "Canviar font",
@@ -66,7 +66,7 @@
             "themes-edit-image-button": "Editar imatge",
             "language-missing-unfinished": "No trobes la teva llengua / veus una llengua inacabada?",
             "language-contribute-button": "Col·laborar!",
-            "language-options-title": "<bmf>Opcions de llengua</bmf>",
+            "language-options-title": "<bm>Opcions de llengua",
             "crash-confirmation": "Estàs <cc>segur</c> que vols <cr>FER PETAR</c> el joc?\nAixò <cr>NO GUARDARÀ</c> les teves dades.",
             "anticheat-api-disabled": "<cc>{mod}</c> ha <cr>desactivat</c> l'ús de trucs"
         },
