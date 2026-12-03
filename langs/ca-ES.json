@@ -121,7 +121,7 @@
             "japanese-supported": "Aquesta font admet hiragana, katakana i kanji (japonès)",
             "russian-supported": "Aquesta font admet el sistema d'escriptura ciríl·lic (rus)",
             "korean-supported": "Aquesta font admet el sistema d'escriptura hangul (coreà)",
-            "chinese-supported": "Aquesta font admet el sistema d'escriptura hanzi (xinès)""
+            "chinese-supported": "Aquesta font admet el sistema d'escriptura hanzi (xinès)"
         },
         "create-custom-reward": {
             "first-use-warning": "<cr>Warning</c>\nUsing this tool will permenently edit your save file, this may result in a leaderboard ban.\n<cl>Use at your own risk</c>",
