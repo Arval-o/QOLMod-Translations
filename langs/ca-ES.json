@@ -44,14 +44,14 @@
         },
         "ui": {
             "coming-soon": "Ben aviat",
-            "themes-edit-button": "<bm>Editar colors",
+            "themes-edit-button": "Editar colors",
             "ok-button": "<bm>OK",
-            "default-button": "<bm>Predeterminat",
-            "undo-button": "<bm>Desfer",
-            "change-font-button": "<bm>Canviar font",
+            "default-button": "Predeterminat",
+            "undo-button": "Desfer",
+            "change-font-button": "Canviar font",
             "safe-mode-view-reason-button": "Per què?",
-            "export-to-file-button": "<bm>Exportar a arxiu",
-            "import-from-file-button": "<bm>Importar d'un arxiu",
+            "export-to-file-button": "Exportar a arxiu",
+            "import-from-file-button": "Importar d'un arxiu",
             "language-contributors-button": "Veure col·laboradors",
             "cancel-button": "<bm>Enrere",
             "confirm-button": "<bm>Confirmar",
@@ -117,11 +117,11 @@
             }
         },
         "font-select": {
-            "title": "Select Font",
-            "japanese-supported": "This font supports Hiragana, Katakana and Kanji (Japanese)",
-            "russian-supported": "This font supports the Cyrillic writing system (Russian)",
-            "korean-supported": "This font supports the Hangul writing system (Korean)",
-            "chinese-supported": "This font supports the Hanzi writing system (Chinese"
+            "title": "Seleccionar font",
+            "japanese-supported": "Aquesta font admet hiragana, katakana i kanji (japonès)",
+            "russian-supported": "Aquesta font admet el sistema d'escriptura ciríl·lic (rus)",
+            "korean-supported": "Aquesta font admet el sistema d'escriptura hangul (coreà)",
+            "chinese-supported": "Aquesta font admet el sistema d'escriptura hanzi (xinès)""
         },
         "create-custom-reward": {
             "first-use-warning": "<cr>Warning</c>\nUsing this tool will permenently edit your save file, this may result in a leaderboard ban.\n<cl>Use at your own risk</c>",
