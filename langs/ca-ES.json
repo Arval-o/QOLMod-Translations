@@ -124,82 +124,82 @@
             "chinese-supported": "Aquesta font admet el sistema d'escriptura hanzi (xinès)"
         },
         "create-custom-reward": {
-            "first-use-warning": "<cr>Warning</c>\nUsing this tool will permenently edit your save file, this may result in a leaderboard ban.\n<cl>Use at your own risk</c>",
-            "create-button": "Create"
+            "first-use-warning": "<cr>Atenció</c>\nAquesta eina editarà permanentment les dades del joc, i podria resultar en una expulsió de la classificació.\n<cl>Utilitza-la sota la teva responsabilitat.</c>",
+            "create-button": "Crear"
         },
         "labels": {
-            "cheat-indicator-label": "Cheat Indicator",
-            "noclip-only-label": "Noclip Only",
-            "none-added-hint": "No labels added.\nYou can <cc>add</c> labels with the\n<cl>buttons</c> on the <cp>right</c> side."
+            "cheat-indicator-label": "Indicador de trucs",
+            "noclip-only-label": "Només noclip",
+            "none-added-hint": "No s'han afegit etiquetes.\nPots <cc>afegir</c> etiquetes amb els\n<cl>botons</c> que es troben al costat <cp>dret</c>."
         },
         "search-tab": {
-            "placeholder": "Search a mod..."
+            "placeholder": "Cerca un mod..."
         },
         "setup-rotation": {
-            "title": "Edit Rotation",
-            "input-placeholder": "Rotation",
-            "input-title": "Rotation"
+            "title": "Editar rotació",
+            "input-placeholder": "Rotació",
+            "input-title": "Rotació"
         },
         "setup-shortcut": {
-            "title": "Edit Shortcut",
-            "in-menu": "In Menu",
-            "in-game": "In Game",
-            "in-game-pause": "In Pause",
-            "in-editor": "In Editor",
-            "in-editor-pause": "In Editor Pause",
-            "scale-title": "Scale",
-            "opacity-title": "Opacity",
-            "enabled-title": "Enabled",
-            "movable-title": "Movable"
+            "title": "Editar drecera",
+            "in-menu": "Al menú",
+            "in-game": "En partida",
+            "in-game-pause": "En pausa",
+            "in-editor": "A l'editor",
+            "in-editor-pause": "En pausa de l'editor",
+            "scale-title": "Escala",
+            "opacity-title": "Opacitat",
+            "enabled-title": "Activat",
+            "movable-title": "Movible"
         },
         "select-item": {
-            "title-generic": "Select Item",
-            "title-background": "Select Shortcut Background",
-            "title-icon": "Select Shortcut Icon"
+            "title-generic": "Seleccionar element",
+            "title-background": "Seleccionar fons de drecera",
+            "title-icon": "Seleccionar icona de drecera"
         },
         "animation": {
-            "none": "None",
-            "from-top": "From Top",
-            "from-bottom": "From Bottom",
-            "from-left": "From Left",
-            "from-right": "From Right",
-            "scale-in": "Scale",
-            "fade-in": "Fade In",
+            "none": "Cap",
+            "from-top": "Des de dalt",
+            "from-bottom": "Des de baix",
+            "from-left": "Des de l'esquerra",
+            "from-right": "Des de la dreta",
+            "scale-in": "Escala",
+            "fade-in": "Esvaïment",
             "preview-error-none": {
-                "title": "Preview Animation",
-                "text": "There is no animation to preview."
+                "title": "Previsualitzar animació",
+                "text": "No hi ha cap animació per previsualitzar."
             }
         },
         "uncomplete-level": {
-            "no-level-found": "No <cc>level</c> found, try opening a <cc>level</c> page.",
-            "found-confirmation": "Are you sure you want to uncomplete <cc>%s</c>.\nThis <cr>cannot be undone</c>",
-            "wrong-type-confirmation": "Unsupported level type <cc>%s</c>"
+            "no-level-found": "No s'ha trobat cap <cc>nivell</c>, prova d'obrir una pàgina de <cc>nivell</c>.",
+            "found-confirmation": "Estàs segur que vols descompletar aquest nivell? <cc>%s</c>.\nAixò <cr>no es pot desfer</c>",
+            "wrong-type-confirmation": "Tipus de nivell no suportat <cc>%s</c>"
         },
         "clone-level": {
-            "success": "<cg>Successfully</c> cloned level!"
+            "success": "Nivell clonat <cg>correctament</c>!"
         },
         "options-ui": {
             "seperate-alert": {
-                "title": "Seperated Options",
-                "text": "The <cc>options</c> for modules have not been removed,\nThey are now found in seperate menus for <cy>each</c> player.\nYou can find these with the [+] button next to the <cl>Player 1</c> and <cl>Player 2</c> text"
+                "title": "Opcions separades",
+                "text": "Les <cc>opcions</c> dels mòduls no s'han eliminat.\nAra es troben en menús separats per a <cy>cada</c> jugador.\nLes pots trobar amb el botó [+] al costat del text <cl>Jugador 1</c> i <cl>Jugador 2</c>."
             }
         },
         "iconic": {
-            "override-primary-label": "Override Primary",
-            "override-secondary-label": "Override Secondary",
-            "override-glow-label": "Override Glow",
-            "override-trail-label": "Override Trail",
-            "override-ghost-label": "Override Ghost",
-            "override-wave-trail-label": "Override Wave Trail",
-            "override-dash-fire-label": "Override Dash Fire",
-            "override-spider-teleport-label": "Override Spider Teleport",
-            "override-fine-outline-label": "Override Fine Outline",
-            "seperate-label": "Seperate\nColours",
-            "dual-mode-invert": "Invert",
-            "dual-mode-same": "Same",
-            "dual-mode-seperate": "Seperate",
-            "fine-outline-missing-error": "This requires the mod <cc>Fine Outline</c> by <cp>Alphalaneous</c> to be installed.",
-            "profiles-title": "Icon Effect Profiles"
+            "override-primary-label": "Substituir color primari",
+            "override-secondary-label": "Substituir color secundari",
+            "override-glow-label": "Substituir brillantor",
+            "override-trail-label": "Substituir estela",
+            "override-ghost-label": "Substituir fantasma",
+            "override-wave-trail-label": "Substituir estela de wave",
+            "override-dash-fire-label": "Substituir foc de dash",
+            "override-spider-teleport-label": "Substituir teleport d'aranya",
+            "override-fine-outline-label": "Substituir contorn fi",
+            "seperate-label": "Colors\nseparats",
+            "dual-mode-invert": "Invertir",
+            "dual-mode-same": "Igual",
+            "dual-mode-seperate": "Separat",
+            "fine-outline-missing-error": "Això requereix que el mod <cc>«Fine Outline»</c> de <cp>«Alphalaneous»</c> estigui instal·lat.",
+            "profiles-title": "Perfils d'efectes d'icones"
         },
         "edit-layout": {
             "title": "Edit Layout"
