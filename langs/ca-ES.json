@@ -202,21 +202,21 @@
             "profiles-title": "Perfils d'efectes d'icones"
         },
         "edit-layout": {
-            "title": "Edit Layout"
+            "title": "Editar disposició"
         },
         "edit-range-ui": {
-            "title": "Edit Ranges",
-            "add-button": "Add",
-            "enabled-label": "Enabled",
-            "practice-label": "Practice Only",
-            "notify-label": "Notify",
-            "per-level-error": "You must be in a level to edit per-level configs",
-            "disabled-tab": "Disabled",
+            "title": "Editar rangs",
+            "add-button": "Afegir",
+            "enabled-label": "Activat",
+            "practice-label": "Només mode de pràctica",
+            "notify-label": "Notificar",
+            "per-level-error": "Has d'estar dins d'un nivell per editar les configuracions per nivell",
+            "disabled-tab": "Desactivat",
             "global-tab": "Global",
-            "perlevel-tab": "Per-Level",
+            "perlevel-tab": "Per nivell",
             "info-alert": {
-                "title": "Auto Range help",
-                "text": "Ranges allow you to have a module <cg>auto-activate</c> or <cr>deactivate</c> when your percentage is in a specified range.\nEnable will turn the module <cg>on</c> when in the range.\nDisable will turn the module <cr>off</c> when in the range."
+                "title": "Ajuda automàtica de rangs",
+                "text": "Els rangs permeten que un mòdul s'<cg>activi automàticament</c> o es <cr>desactivi</c> quan el teu percentatge estigui dins d'un rang especificat.\nActivar <cg>encendrà</c> el mòdul quan estiguis dins del rang.\nDesactivar <cr>apagarà</c> el mòdul quan estiguis dins del rang."
             }
         },
         "enums": {
